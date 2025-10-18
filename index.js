@@ -100,10 +100,54 @@ for(let marks of arr){
     // For a given array with prices of 5 items -> [250,645,300,900,50]
     // All items have an offer of 10% OFF on them. Change the array to store final price after applying offer.
 
-    let prices = [250,645,300,900,50];
-    for(let price of prices){
-        let newprice = price*0.1;
-        prices[i] = price[i] - newprice;
-        console.log(price);
-    }
+   
       
+
+    // Arrays practice questions
+    // Create an array to store companies ->  "Bloomberg", "Microsoft", "Uber", "Google", "IBM", "Netflix"
+    // Remove the first company from the array 
+
+    let companyArray = ["Bloomberg", "Microsoft", "Uber", "Google", "IBM", "Netflix"];
+    console.log("Deleted element is : ",companyArray.shift());
+    console.log("New Array Will Be : ",companyArray);
+
+    // Remove uber and add OLA in its place
+    let replaceword = companyArray.splice(1,1,"OLA")
+    console.log("Replace Uper with OLA : ", replaceword)
+
+    // Add Amazon at the end
+    let addnewword = companyArray.push("Amazon");
+    console.log("After adding Amazon at the end : ", companyArray)
+
+
+    // Functions Practice Questions
+    // Create a function using "function" keyword That takes a string as an argument and returns the number of vowels in the string.
+
+    function findVowels(a) {
+        let count = 0;
+        for(let str of a){
+            if(str== 'a' || str=='e' || str=='i' || str=='o' || str=='o'){
+                console.log(str , "is a vowel");
+               count++;
+            }
+             
+        }
+        console.log("Count of vowel words are : ",count)
+        return count;
+    }
+findVowels("I am Fizza Rehman");
+
+// using arrow function
+const findAndCountVowels = (v) => {
+        let count = 0;
+        for(let str of v){
+            if(str== 'a' || str=='e' || str=='i' || str=='o' || str=='o'){
+                console.log(str , "is a vowel");
+               count++;
+            }
+             
+        }
+        console.log("Count of vowel words are : ",count)
+        return count;
+    }
+findAndCountVowels("I am Fizza Rehman");
